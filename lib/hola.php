@@ -1,5 +1,6 @@
 <?php
 // Autor: Tu Nombre <tu@email.com>
+require('HolaMundo.php');
 print "Introduce tu nombre:";
 $nombre = trim(fgets(STDIN));
-@print "Hola, {$nombre}\n";
+print new HolaMundo($nombre);
